@@ -5,3 +5,5 @@ SAT 9:00 AM - 6:00 PM
 SUN 9:00 AM - 5:00 PM
 MON 9:00 AM - Noon
 (Library open times to public are SAT 10:00 AM - 6:00 PM, SUN 1:00 PM - 5:00 PM, MON 10:00 AM - 6:00 PM).
+
+Event page on EventBrite: [registration](https://www.eventbrite.com/e/open-book-hack-weekend-at-the-new-york-public-library-registration-9532284319)
