@@ -8,7 +8,7 @@ Saturday January 11
 
 Sunday January 12
 9:00am-9:45am  - Progress report from teams - what do you have? / what do you need? (breakfast)
->9:45am - Hacking begins (lunch, eventually)
+9:45am - Hacking begins (lunch, eventually)
 2:30pm-3:00pm - Emergency! Emergency! ... any teams can broadcast requests for inspiration/help/hugs (snacks)
 6:00pm  - Site closes ... hacking may continue offsite
 
