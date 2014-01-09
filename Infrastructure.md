@@ -1,4 +1,4 @@
-# PressBooks
+## PressBooks (open source book production)
 
 PressBooks is an open source book content management & production system, built on top of WordPress Multisite. It exports in multiple formats: 
 * EPUB 2.01
@@ -14,7 +14,7 @@ There are a couple of projects that might be interesting, including:
 - building alternate/non-linear interface/themes to web versions of PressBooks books (based on eg. chapter level tags, or content-level tags)
 - working on the EPUB3.0 export module.
 
-## Info:
+### Info:
 * You can find & download PressBooks code here: http://github.com/pressbooks/pressbooks
 * Here is an example of a PressBooks "web book": http://book.pressbooks.com
 * Contact info: hugh@pressbooks.com
