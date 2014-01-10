@@ -5,3 +5,5 @@ Several open source projects are being developed under Readium.org umbrella incl
 [ReadiumJS](http://readium.org/projects/readiumjs)  a JavaScript library and viewer for EPUB 3 rendering optimized for use to render EPUB files directly from websites and in browser-based "cloud" readers. Includes a Chrome App configuration which will soon replace the original Readium Chrome Extension. Shares underlying JS code with...
 
 [ReadiumSDK](http://readium.org/projects/readiumsdk) a hybrid library (C++, JS code, and integration glue to platform's built-in browser engine) for EPUB 3 rendering optimized for native apps on tablets, devices and PCs.
+
+IRC: #readium on irc.freednode.net
