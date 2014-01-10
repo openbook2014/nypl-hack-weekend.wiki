@@ -13,6 +13,7 @@ There are a couple of projects that might be interesting, including:
 - specifying/building an API for (PressBooks) books (see: http://www.slideshare.net/mackinaw/book-as-api-alistair-croll-hugh-mcguire)
 - building alternate/non-linear interface/themes to web versions of PressBooks books (based on eg. chapter level tags, or content-level tags)
 - working on the EPUB3.0 export module.
+- enabling Hypothes.is within the PressBooks webbooks -- bonus points for being able to extract the comment data usefully & package into the exports.
 
 ### PressBooks Info:
 * You can find & download PressBooks code here: http://github.com/pressbooks/pressbooks
