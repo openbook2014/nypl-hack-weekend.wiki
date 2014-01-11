@@ -9,8 +9,8 @@ NA = not active hack weekend project (at this moment)
 * specifying/building an API for ( [PressBooks](https://github.com/pressbooks/pressbooks) ) book content ... and doing something interesting with it (Hugh McGuire) NA
 * building alternate/non-linear interface/themes to web versions of ( [PressBooks](https://github.com/pressbooks/pressbooks) ) books (based on eg. chapter level tags, or content-level tags) (Hugh McGuire)
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
-* PDF (or PDF + XML) to reflowable EPUB (Dave NYPL)
-* Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille)
+* PDF (or PDF + XML) to reflowable EPUB (Dave and Noreen @ NYPL)
+* Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille) NA
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
 * Layer on top of web version of book w/ different navigation e.g. by tag or content type - a theme that sets on WordPress for this (Hugh McGuire)
 * multi-screen e-reader
