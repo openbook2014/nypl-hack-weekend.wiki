@@ -4,7 +4,6 @@ NA = not active hack weekend project (at this moment)
 
 * e-Textbook functionality with EPUB 3 (Tamura-san) [FYI](https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)
 
-* open solutions for managing personal experience w/ library of EPUB content (Jonah Modell)
 
 * integrate Hypothes.is Open Annotations within the ( [PressBooks](https://github.com/pressbooks/pressbooks) ) webbooks -- bonus points for being able to extract the comment data usefully & package into exports.
 
@@ -36,3 +35,4 @@ NA = not active hack weekend project (at this moment)
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille) NA Merged with Book Club
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
 * specifying/building an API for ( [PressBooks](https://github.com/pressbooks/pressbooks) ) book content ... and doing something interesting with it (Hugh McGuire)
+* open solutions for managing personal experience w/ library of EPUB content
