@@ -1,9 +1,6 @@
-NA = not active hack weekend project (at this moment)
-
 ##Active Projects
 
 * e-Textbook functionality with EPUB 3 (Tamura-san) [FYI](https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)
-
 
 * integrate Hypothes.is Open Annotations within the ( [PressBooks](https://github.com/pressbooks/pressbooks) ) webbooks -- bonus points for being able to extract the comment data usefully & package into exports.
 
@@ -20,6 +17,8 @@ NA = not active hack weekend project (at this moment)
 * implement scrollable interface for Epub.js with continuous scroll (Brian)
 
 * Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online library catalogues feel like a library (Cori Allen)
+
+* package EPUB title w/ EPUB viewer (ReadiumJS) into native app via PhoneGap a la Baker Framework (Peter K)
 
 ##Open for Volunteers or Inclusion in Project
 * Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
