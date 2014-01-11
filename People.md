@@ -13,11 +13,5 @@
 * Tom McCartney [Learning Ally] (http://www.learningally.org) tmccartney@learningally.org
 * Brandon Haugen - [Datalogics](http://www.datalogics.com/) @Brandon_Haugen
 
-###ePub Files Donated by Perseus Books  
 
-* DropBox
-* https://www.dropbox.com/sh/86vkst7mws3qozi/I29k6oKjka
-
-###ePub Files Open Acces Hathi Trust
-* http://www.hathitrust.org/data
  
