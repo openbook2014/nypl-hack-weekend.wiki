@@ -23,16 +23,16 @@ NA = not active hack weekend project (at this moment)
 * Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online library catalogues feel like a library (Cori Allen)
 
 ##Open for Volunteers or Inclusion in Project
-* Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy) NA
-* integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy) NA
-* integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy) NA
-* package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy) NA
+* Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
+* integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy)
+* integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy)
+* package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
+* define precomputed index data structure (such as trie) in XML or JSON to support rapid/rich searching an EPUB file (Jake Hartnell / Bill McCoy)
 
 ## Merged or Inactive 
 * Prepackaging an index in an epub file to power client-side search (AJ Renold) NA - Book CLub
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille) Merged with Book Club
 * integration of blogs and EPUB content (?) NA Merged with Book Club
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille) NA Merged with Book Club
-
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
 * specifying/building an API for ( [PressBooks](https://github.com/pressbooks/pressbooks) ) book content ... and doing something interesting with it (Hugh McGuire) NA
