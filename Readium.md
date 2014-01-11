@@ -14,4 +14,4 @@ Several open source projects are being developed under Readium.org umbrella incl
 
 * The APIs to both the native-application ReadiumSDK and the ReadiumJS shared-shared Javascript layer can be found [here](http://readium.github.io/sdk-api-doc/)
 
-* A quickie guide to using the annotations APIs are [here](https://docs.google.com/document/d/1O8V0C2XaynobpDApnQvGcfgE4aCDj7BiZ5W-4eOupIk/edit#)
+* A quickie guide to using the annotation APIs is [here](https://docs.google.com/document/d/1O8V0C2XaynobpDApnQvGcfgE4aCDj7BiZ5W-4eOupIk/edit#)
