@@ -1,6 +1,6 @@
 * Prepackaging an index in an epub file to power client-side search (AJ Renold)
 * e-Textbook functionality with EPUB 3 (Tamura-san) [FYI](https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)
-* open solutions for managing personal experience w/ library of EPUB content (?)
+* open solutions for managing personal experience w/ library of EPUB content (Jonah Modell)
 * integration of blogs and EPUB content (?)
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
 * integrate Hypothes.is Open Annotations within the ( [PressBooks](https://github.com/pressbooks/pressbooks) ) webbooks -- bonus points for being able to extract the comment data usefully & package into exports.
