@@ -12,7 +12,7 @@ NA = not active hack weekend project (at this moment)
 * PDF (or PDF + XML) to reflowable EPUB (Dave and Noreen @ NYPL)
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille) NA
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
-* multi-screen e-reader
+* multi-screen e-reader = project images on second screen (Aaron Franko)
 * implement scrollable interface for Epub.js with continuous scroll (Brian)
 * Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online library catalogues feel like a library (Cori Allen)
 * Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
