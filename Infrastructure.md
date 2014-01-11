@@ -10,7 +10,7 @@
 
 ## Content Creation
 
-[[PressBooks]]
+[[PressBooks]] Open Source book content management/production tool based on WordPress. Epub 2.01, PDF, MOBI & WEB outputs. EPUB3.0 is ... under development.
 
 [EPUB3 Sliderizer](https://github.com/danielweck/epub3-sliderizer) open source program to create EPUB3/HTML5 slide presentations. Uses EPUBCheck for validation.
 
