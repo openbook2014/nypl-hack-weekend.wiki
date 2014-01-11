@@ -8,3 +8,9 @@
 * Paul Beaudoin [NYPL Labs](http://labs.nypl.org) @nonword paulbeaudoin@nypl.org
 * Cori Allen @plainpioneer coriallen@gmail.com
 * Charlotte Chang [RoR with product design leanings] @glamouracademy charlottechang.ny@gmail.com
+
+###ePub Files Donated by Perseus Books  
+
+# DropBox
+# https://www.dropbox.com/sh/86vkst7mws3qozi/I29k6oKjka
+
