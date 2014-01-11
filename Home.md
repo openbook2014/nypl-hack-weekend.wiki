@@ -1,6 +1,6 @@
 Welcome to the Open Book 2014 NYPL Hack Weekend wiki (Jan 13-15)! 
 
-#openbook2014
+Twitter hashtag: openbook2014
 
 [[Logistics]]
 
