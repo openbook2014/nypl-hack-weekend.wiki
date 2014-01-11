@@ -30,9 +30,9 @@ NA = not active hack weekend project (at this moment)
 * define precomputed index data structure (such as trie) in XML or JSON to support rapid/rich searching an EPUB file (Jake Hartnell / Bill McCoy)
 
 ## Merged or Inactive 
-* Prepackaging an index in an epub file to power client-side search (AJ Renold) NA - Book CLub
+* Prepackaging an index in an epub file to power client-side search (AJ Renold) - Book CLub
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille) Merged with Book Club
-* integration of blogs and EPUB content (?) NA Merged with Book Club
+* integration of blogs and EPUB content (?) Merged with Book Club
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille) NA Merged with Book Club
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
-* specifying/building an API for ( [PressBooks](https://github.com/pressbooks/pressbooks) ) book content ... and doing something interesting with it (Hugh McGuire) NA
+* specifying/building an API for ( [PressBooks](https://github.com/pressbooks/pressbooks) ) book content ... and doing something interesting with it (Hugh McGuire)
