@@ -7,4 +7,4 @@
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
 * package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
-* Build a glossary/vocabulary list from words within ebook (bonus: integrate that list with some game/word building) (Charlotte Chang)
+* Build a glossary/vocabulary list from words within ebook that can be saved (bonus: integrate that list with some game/word building) (Charlotte Chang)
