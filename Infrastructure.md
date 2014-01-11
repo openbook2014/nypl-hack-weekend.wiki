@@ -6,7 +6,7 @@
 
 [adaptive-layout](https://code.google.com/p/adaptive-layout/) open source implementation of [EPUB Adaptive Layout](http://www.idpf.org/epub/pgt/), aka CSS Page Templates, specification 
 
-[epubcrude](https://github.com/rkwright/epubcrude) Eclipse plugin/perspective to allow users to create, replace, update, delete and edit EPUB files. Uses EPUBCheck for validation.
+[epubcrude](http://rkwright.github.io/geofx-pages/epubcrude.html) Eclipse plugin/perspective to allow users to create, replace, update, delete and edit EPUB files. Uses EPUBCheck for validation. The github repo is [here](https://github.com/rkwright/epubcrude)
 
 ## Content Creation
 
