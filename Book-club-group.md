@@ -8,3 +8,4 @@ People & skills
 * Edina Ruby on rail backend html css java script
 * Sara java script python 
 * Dan - Ruby on rails - Python - 
+* Parker - ux design - rails
