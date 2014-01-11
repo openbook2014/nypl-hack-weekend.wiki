@@ -2,7 +2,7 @@
 
 [[Readium]]
 
-[[epub.js]]
+[epub.js](https://github.com/futurepress/epub.js) open source JavaScript library for working with ebooks.
 
 [adaptive-layout](https://code.google.com/p/adaptive-layout/) open source implementation of [EPUB Adaptive Layout](http://www.idpf.org/epub/pgt/), aka CSS Page Templates, specification 
 
@@ -19,3 +19,7 @@
 ## ePub Manipulation
 
 [pyepub](https://github.com/gabalese/pyepub) OSS python package for ePub manipulation, esp. bookplates, metadata. Contributors: Gabriele Alese (Edizioni E/O) and Eric Hellman (Gluejar)
+
+## Annotation
+
+[Hypothes.is](http://hypothes.is) Open source annotation software.
