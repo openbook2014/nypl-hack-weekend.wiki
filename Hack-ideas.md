@@ -6,7 +6,7 @@ NA = not active hack weekend project (at this moment)
 * integration of blogs and EPUB content (?) NA
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
 * integrate Hypothes.is Open Annotations within the ( [PressBooks](https://github.com/pressbooks/pressbooks) ) webbooks -- bonus points for being able to extract the comment data usefully & package into exports.
-* specifying/building an API for ( [PressBooks](https://github.com/pressbooks/pressbooks) ) book content ... and doing something interesting with it (Hugh McGuire)
+* specifying/building an API for ( [PressBooks](https://github.com/pressbooks/pressbooks) ) book content ... and doing something interesting with it (Hugh McGuire) NA
 * building alternate/non-linear interface/themes to web versions of ( [PressBooks](https://github.com/pressbooks/pressbooks) ) books (based on eg. chapter level tags, or content-level tags) (Hugh McGuire)
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
 * PDF (or PDF + XML) to reflowable EPUB (Dave NYPL)
