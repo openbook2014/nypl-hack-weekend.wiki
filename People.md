@@ -1,7 +1,7 @@
 ### participants please add your name and info below
 
 * Bill McCoy [Readium.org](http://readium.org)/[IDPF](http://idpf.org) @billmccoy
-* Dave Mayo [Harvard->Huit->LTS->Scaling Innovation Project](http://huit.harvard.edu/services/library-technology-services) @pobocks dave_mayo@harvard.edu
+* Dave Mayo [Harvard->Huit->LTS->Scaling Innovation Project](http://huit.harvard.edu/services/library-technology-services) @pobocks dave_mayo@harvard.edu [github](https://github.com/pobocks/)
 * Jake Hartnell [Hypothes.is / Epub.js](http://hypothes.is) @JakeHartnell jake.hartnell@hypothes.is
 * Ric Wright [Readium Foundation](http://www.readium.org)
 * Jean Kaplansky [Aptara](http://www.aptaracorp.com) @jeankaplansky jean.kaplansky@aptaracorp.com
