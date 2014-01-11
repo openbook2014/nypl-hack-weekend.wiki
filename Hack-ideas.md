@@ -11,3 +11,4 @@
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
 * package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
 * Build a glossary/vocabulary list from words within ebook that can be saved (bonus: integrate that list with some game/word building) (Charlotte Chang)
+* Intercept "share" emails from proprietary reading platforms (iBooks, Kindle) and allow user to establish rules for how to connect this content to social media (Twitter, Blogger, Goodreads(?))
