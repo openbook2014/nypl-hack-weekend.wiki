@@ -4,6 +4,16 @@
 
 [[epub.js]]
 
+[adaptive-layout](https://code.google.com/p/adaptive-layout/) open source implementation of [EPUB Adaptive Layout](http://www.idpf.org/epub/pgt/), aka CSS Page Templates, specification 
+
+[epubcrude](https://github.com/rkwright/epubcrude) Eclipse plugin/perspective to allow users to create, replace, update, delete and edit EPUB files. Uses EPUBCheck for validation.
+
 ## Content Creation
 
 [[PressBooks]]
+
+[EPUB3 Sliderizer](https://github.com/danielweck/epub3-sliderizer) open source program to create EPUB3/HTML5 slide presentations. Uses EPUBCheck for validation.
+
+[epub-tools](https://code.google.com/p/epub-tools/) open source tools for converting DocBook and Word .docx files to EPUB (not updated for EPUB 3)
+
+
