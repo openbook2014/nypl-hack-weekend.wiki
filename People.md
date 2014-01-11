@@ -14,5 +14,5 @@
 * Brandon Haugen - [Datalogics](http://www.datalogics.com/) @Brandon_Haugen
 * Noreen Whysel - [Information Architecture Institute](http://iainstitute.org), MSLIS Pratt, @nwhysel
 * Camille Pène @fluxcamille @labodeledition camille.pene@labodeledition.com
-
+* Peter Krautzberger  @pkrautz - [MathJax](http://github.com/mathjax/mathjax) peter.krautzberger@mathjax.org
  
