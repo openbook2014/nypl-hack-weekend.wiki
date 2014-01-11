@@ -11,7 +11,7 @@
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
 * package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
 * User can build a glossary/vocabulary list from words within ebook that can be saved/used (bonus: integrate that list with some game/word building) (Charlotte Chang)
-* Intercept "share" emails from proprietary reading platforms (iBooks, Kindle) and allow user to establish rules for how to connect this content to social media (Twitter, Blogger, Goodreads(?)) (Dan Scannell)
+* Intercept "share" emails from proprietary reading platforms (iBooks, Kindle) and allow user to establish rules for how to connect this content to social media (Twitter, Blogger, Goodreads(?)). Could perhaps make use of ClickSlide to more quickly connect to Social Media APIs... (Dan Scannell)
 * PDF (or PDF + XML) to reflowable EPUB (Dave NYPL)
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille)
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
