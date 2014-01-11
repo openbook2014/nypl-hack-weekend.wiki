@@ -19,5 +19,5 @@ NA = not active hack weekend project (at this moment)
 * integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy)
 * integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy)
 * package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
-* Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online libraries feel like a library (Cori Allen)
+* Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online library catalogues feel like a library (Cori Allen)
 
