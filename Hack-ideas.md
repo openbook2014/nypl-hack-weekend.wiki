@@ -3,3 +3,4 @@
 * integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy)
 * integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy)
 * open solutions for managing personal experience w/ library of EPUB content (?)
+* integration of blogs and EPUB content (?)
