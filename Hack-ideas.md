@@ -24,7 +24,6 @@
 * Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
 * integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy)
 * integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy)
-* package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
 * define precomputed index data structure (such as trie) in XML or JSON to support rapid/rich searching an EPUB file (Jake Hartnell / Bill McCoy)
 
 ## Merged or Inactive 
