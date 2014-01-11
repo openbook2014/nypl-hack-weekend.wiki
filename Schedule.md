@@ -9,5 +9,5 @@
 ### Sunday January 12
 - 9:00am-9:45am  - Progress report from teams - what do you have? / what do you need? (breakfast)
 - 9:45am - Hacking begins (lunch, eventually)
-- 4:30pm - Hack Demos!  Each team gets 3 minutes to present what they did and what’s next. Prizes will be awarded for most audacious, useful, innovative hacks. Grand prize is Google Nexus 7 tablets for each member of winning team. 
-- 6:00pm  - Site closes
+- 4:30pm - Hack Demos!  Each team gets 3 minutes to present what they did and what’s next. Team judged to have contributed the audacious/innovative/interesting hack will receive the grand prize: a Google Nexus7 tablet for each team member. 
+- ~6:00pm  - Site closes
