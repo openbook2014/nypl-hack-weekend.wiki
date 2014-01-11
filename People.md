@@ -5,3 +5,4 @@
 * Jake Hartnell [Hypothes.is / Epub.js](http://hypothes.is) @JakeHartnell jake.hartnell@hypothes.is
 * Ric Wright [Readium Foundation](http://www.readium.org)
 * Jean Kaplansky [Aptara](http://www.aptaracorp.com) @jeankaplansky jean.kaplansky@aptaracorp.com
+* Paul Beaudoin [NYPL Labs](http://labs.nypl.org) @nonword paulbeaudoin@nypl.org
