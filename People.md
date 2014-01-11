@@ -1,0 +1,1 @@
+Bill McCoy [Readium.org](http://readium.org)/[IDPF](http://idpf.org) @billmccoy
