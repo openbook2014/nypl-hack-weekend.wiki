@@ -8,7 +8,7 @@ Several open source projects are being developed under Readium.org umbrella incl
 
 **Some useful links:**
 
-* IRC: #readium on irc.freednode.net - members of the Readium team will be trying to keep an eye on the chat window to answer questions during the Hackathon
+* IRC: #readium on irc.freednode.net - members of the Readium team will be trying to keep an eye on the chat window to answer questions during the Hackathon.  A quick tutorial on IRC is [here]( http://codex.wordpress.org/IRC)
 
 * How to get the code and build the ReadiumJS Viewer and the new Chrome Extension can be found [here](https://github.com/readium/readium-js-viewer/blob/release/Hackathon/README.md)
 
