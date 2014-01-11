@@ -5,3 +5,4 @@
 * open solutions for managing personal experience w/ library of EPUB content (?)
 * integration of blogs and EPUB content (?)
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
+* General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
