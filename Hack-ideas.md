@@ -1,11 +1,10 @@
 * Prepackaging an index in an epub file to power client-side search (AJ Renold)
-* e-Textbook functionality with EPUB 3 (Tamura-san)
+* e-Textbook functionality with EPUB 3 (Tamura-san) [FYI](https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)
 * integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy)
 * integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy)
 * open solutions for managing personal experience w/ library of EPUB content (?)
 * integration of blogs and EPUB content (?)
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
-* integrate Hypothes.is Open Annotations with PressBooks ... [and make sure comment data can be exported] 
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
 * package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
 * Build a glossary/vocabulary list from words within ebook that can be saved (bonus: integrate that list with some game/word building) (Charlotte Chang)
