@@ -16,4 +16,4 @@
 * Camille Pène @fluxcamille @labodeledition camille.pene@labodeledition.com
 * Peter Krautzberger  @pkrautz - [MathJax](http://github.com/mathjax/mathjax) peter.krautzberger@mathjax.org
 * Eric Hellman @gluejar - [Unglue.it](https://unglue.it) eric@gluejar.com
-* Hugh McGuire @hughmcguire - [PressBooks](http://pressbooks.com) hughmcguire@gmail.com
+* Hugh McGuire [@hughmcguire](http://twitter.com/hughmcguire) - [PressBooks](http://pressbooks.com) hughmcguire@gmail.com
