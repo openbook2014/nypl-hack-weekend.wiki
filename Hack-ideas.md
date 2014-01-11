@@ -6,3 +6,4 @@
 * integration of blogs and EPUB content (?)
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
+* package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
