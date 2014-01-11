@@ -7,7 +7,6 @@
 * specifying/building an API for ( [PressBooks](https://github.com/pressbooks/pressbooks) ) book content ... and doing something interesting with it
 * building alternate/non-linear interface/themes to web versions of ( [PressBooks](https://github.com/pressbooks/pressbooks) ) books (based on eg. chapter level tags, or content-level tags)
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
-* User can build a glossary/vocabulary list from words within ebook that can be saved/used (bonus: integrate that list with some game/word building) (Charlotte Chang)
 * PDF (or PDF + XML) to reflowable EPUB (Dave NYPL)
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille)
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
