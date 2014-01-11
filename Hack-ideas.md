@@ -13,10 +13,10 @@ NA = not active hack weekend project (at this moment)
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille)
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
 * Layer on top of web version of book w/ different navigation e.g. by tag or content type - a theme that sets on WordPress for this (Hugh McGuire)
+* multi-screen e-reader
+* implement scrollable interface for Epub.js with continuous scroll (Brian)
 * Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
 * integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy)
 * integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy)
 * package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
-* multi-screen e-reader
-* implement scrollable interface for Epub.js with continuous scroll (Brian)
 
