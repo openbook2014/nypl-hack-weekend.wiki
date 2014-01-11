@@ -6,3 +6,4 @@
 * Ric Wright [Readium Foundation](http://www.readium.org)
 * Jean Kaplansky [Aptara](http://www.aptaracorp.com) @jeankaplansky jean.kaplansky@aptaracorp.com
 * Paul Beaudoin [NYPL Labs](http://labs.nypl.org) @nonword paulbeaudoin@nypl.org
+* Cori Allen @plainpioneer coriallen@gmail.com
