@@ -15,8 +15,8 @@ NA = not active hack weekend project (at this moment)
 * multi-screen e-reader = project images on second screen (Aaron Franko)
 * implement scrollable interface for Epub.js with continuous scroll (Brian)
 * Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online library catalogues feel like a library (Cori Allen)
-* Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
-* integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy)
-* integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy)
-* package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
+* Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy) NA
+* integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy) NA
+* integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy) NA
+* package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy) NA
 
