@@ -16,4 +16,6 @@
 
 [epub-tools](https://code.google.com/p/epub-tools/) open source tools for converting DocBook and Word .docx files to EPUB (not updated for EPUB 3)
 
+## ePub Manipulation
 
+[pyepub](https://github.com/gabalese/pyepub) OSS python package for ePub manipulation, esp. bookplates, metadata. Contributors: Gabriele Alese (Edizioni E/O) and Eric Hellman (Gluejar)
