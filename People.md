@@ -13,5 +13,6 @@
 * Tom McCartney [Learning Ally] (http://www.learningally.org) tmccartney@learningally.org
 * Brandon Haugen - [Datalogics](http://www.datalogics.com/) @Brandon_Haugen
 * Noreen Whysel - [Information Architecture Institute](http://iainstitute.org), MSLIS Pratt, @nwhysel
+* Camille Pène @fluxcamille @labodeledition camille.pene@labodeledition.com
 
  
