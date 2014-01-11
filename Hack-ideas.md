@@ -16,4 +16,4 @@
 * integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy)
 * package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
 * multi-screen e-reader
-* implement scrollable interface for Epub.js with continuous scroll
+* implement scrollable interface for Epub.js with continuous scroll (Brian)
