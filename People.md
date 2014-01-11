@@ -14,6 +14,7 @@
 * Brandon Haugen - [Datalogics](http://www.datalogics.com/) @Brandon_Haugen
 * Noreen Whysel - [Information Architecture Institute](http://iainstitute.org), MSLIS Pratt, @nwhysel
 * Camille Pène @fluxcamille @labodeledition camille.pene@gmail.com
+* Ben Vershbow @subsublibrary benjaminvershbow@nypl.org
 * Peter Krautzberger  @pkrautz - [MathJax](http://github.com/mathjax/mathjax) peter.krautzberger@mathjax.org
 * Eric Hellman @gluejar - [Unglue.it](https://unglue.it) eric@gluejar.com
 * Hugh McGuire [@hughmcguire](http://twitter.com/hughmcguire) - [PressBooks](http://pressbooks.com) hughmcguire@gmail.com
