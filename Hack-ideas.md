@@ -15,3 +15,4 @@
 * PDF (or PDF + XML) to reflowable EPUB (Dave NYPL)
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille)
 * Layer on top of web version of book w/ different navigation e.g. by tag or content type - a theme that sets on WordPress for this (Hugh McGuire)
+* Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
