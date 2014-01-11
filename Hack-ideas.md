@@ -1,1 +1,1 @@
-* Prepackaging an index in an epub file to power client-side search
+* Prepackaging an index in an epub file to power client-side search (AJ Renold)
