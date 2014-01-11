@@ -15,5 +15,5 @@
 * integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy)
 * integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy)
 * package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
-
+* multi-screen e-reader
 
