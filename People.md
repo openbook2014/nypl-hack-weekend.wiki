@@ -10,6 +10,7 @@
 * Charlotte Chang [RoR with product design leanings] @glamouracademy charlottechang.ny@gmail.com
 * Chrys Wu [@MacDiva](http://twitter.com/MacDiva)
 * Emma Spencer [@enspencer](http://twitter.com/enspencer) emma.n.spencer@gmail.com
+* Tom McCartney [Learning Ally] (http://www.learningally.org) tmccartney@learningally.org
 
 ###ePub Files Donated by Perseus Books  
 
