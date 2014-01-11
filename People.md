@@ -11,6 +11,7 @@
 * Chrys Wu [@MacDiva](http://twitter.com/MacDiva)
 * Emma Spencer [@enspencer](http://twitter.com/enspencer) emma.n.spencer@gmail.com
 * Tom McCartney [Learning Ally] (http://www.learningally.org) tmccartney@learningally.org
+* Brandon Haugen - [Datalogics](http://www.datalogics.com/) @Brandon_Haugen
 
 ###ePub Files Donated by Perseus Books  
 
