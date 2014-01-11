@@ -3,4 +3,4 @@
 * Bill McCoy [Readium.org](http://readium.org)/[IDPF](http://idpf.org) @billmccoy
 * Dave Mayo [Harvard->Huit->LTS->Scaling Innovation Project](http://huit.harvard.edu/services/library-technology-services) @pobocks dave_mayo@harvard.edu
 * Jake Hartnell [Hypothes.is / Epub.js](http://hypothes.is) @JakeHartnell jake.hartnell@hypothes.is
-* Ric Wright [Director of Engineering](http://www.readium.org)
+* Ric Wright [Readium Foundation](http://www.readium.org)
