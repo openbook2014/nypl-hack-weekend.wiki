@@ -6,7 +6,8 @@ Several open source projects are being developed under Readium.org umbrella incl
 
 [ReadiumSDK](http://readium.org/projects/readiumsdk) a hybrid library (C++, JS code, and integration glue to platform's built-in browser engine) for EPUB 3 rendering optimized for native apps on tablets, devices and PCs.
 
-Some useful links:
+*Some useful links:*
+
 IRC: #readium on irc.freednode.net - members of the Readium team will be trying to keep an eye on the chat window to answer questions
 
 How to get the code and build the ReadiumJS Viewer and the new Chrome Extension can be found [here](https://github.com/readium/readium-js-viewer/blob/release/Hackathon/README.md)
