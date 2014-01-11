@@ -1,5 +1,6 @@
 NA = not active hack weekend project (at this moment)
 
+##Active Projects
 * Prepackaging an index in an epub file to power client-side search (AJ Renold) NA
 * e-Textbook functionality with EPUB 3 (Tamura-san) [FYI](https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)
 * open solutions for managing personal experience w/ library of EPUB content (Jonah Modell)
@@ -15,8 +16,13 @@ NA = not active hack weekend project (at this moment)
 * multi-screen e-reader = project images on second screen (Aaron Franko)
 * implement scrollable interface for Epub.js with continuous scroll (Brian)
 * Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online library catalogues feel like a library (Cori Allen)
+
 * Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy) NA
 * integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy) NA
 * integrate [CSS Page Template polyfill](https://code.google.com/p/adaptive-layout/) with ReadiumJS (Bill McCoy) NA
 * package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy) NA
 
+## Merged or Inactive 
+* Prepackaging an index in an epub file to power client-side search (AJ Renold) NA - Book CLub
+* Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille) Merged with Book Club
+* integration of blogs and EPUB content (?) NA Merged with Book Club
