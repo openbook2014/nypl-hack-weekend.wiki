@@ -13,3 +13,5 @@
 * User can build a glossary/vocabulary list from words within ebook that can be saved/used (bonus: integrate that list with some game/word building) (Charlotte Chang)
 * Intercept "share" emails from proprietary reading platforms (iBooks, Kindle) and allow user to establish rules for how to connect this content to social media (Twitter, Blogger, Goodreads(?)) (Dan Scannell)
 * PDF (or PDF + XML) to reflowable EPUB (Dave NYPL)
+* Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille)
+* Layer on top of web version of book w/ different navigation e.g. by tag or content type - a theme that sets on WordPress for this (Hugh McGuire)
