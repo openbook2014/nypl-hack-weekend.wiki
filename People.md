@@ -9,6 +9,7 @@
 * Cori Allen @plainpioneer coriallen@gmail.com
 * Charlotte Chang [RoR with product design leanings] @glamouracademy charlottechang.ny@gmail.com
 * Chrys Wu [@MacDiva](http://twitter.com/MacDiva)
+* Emma Spencer [@enspencer](http://twitter.com/enspencer) emma.n.spencer@gmail.com
 
 ###ePub Files Donated by Perseus Books  
 
