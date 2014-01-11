@@ -5,9 +5,9 @@
 * open solutions for managing personal experience w/ library of EPUB content (?)
 * integration of blogs and EPUB content (?)
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
-* specifying/building an API for (PressBooks) book content ... and doing something interesting with it
-* building alternate/non-linear interface/themes to web versions of (PressBooks) books (based on eg. chapter level tags, or content-level tags)
-* enabling Hypothes.is Open Annotations within the PressBooks webbooks -- bonus points for being able to extract the comment data usefully & package into exports.
+* specifying/building an API for ( [PressBooks](https://github.com/pressbooks/pressbooks) ) book content ... and doing something interesting with it
+* building alternate/non-linear interface/themes to web versions of ( [PressBooks](https://github.com/pressbooks/pressbooks) ) books (based on eg. chapter level tags, or content-level tags)
+* enabling Hypothes.is Open Annotations within the ( [PressBooks](https://github.com/pressbooks/pressbooks) ) webbooks -- bonus points for being able to extract the comment data usefully & package into exports.
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
 * package EPUB title w/ EPUB viewer (e.g. ReadiumJS) into native app via PhoneGap a la Baker Framework (Bill McCoy)
 * Build a glossary/vocabulary list from words within ebook that can be saved (bonus: integrate that list with some game/word building) (Charlotte Chang)
