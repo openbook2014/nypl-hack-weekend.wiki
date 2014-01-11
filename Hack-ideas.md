@@ -14,5 +14,6 @@
 * Intercept "share" emails from proprietary reading platforms (iBooks, Kindle) and allow user to establish rules for how to connect this content to social media (Twitter, Blogger, Goodreads(?)) (Dan Scannell)
 * PDF (or PDF + XML) to reflowable EPUB (Dave NYPL)
 * Book as a social media actor (it can express itself on Twitter, FB etc.) (Camille)
+* Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
 * Layer on top of web version of book w/ different navigation e.g. by tag or content type - a theme that sets on WordPress for this (Hugh McGuire)
 * Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
