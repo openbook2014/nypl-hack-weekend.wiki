@@ -15,4 +15,4 @@
 * Noreen Whysel - [Information Architecture Institute](http://iainstitute.org), MSLIS Pratt, @nwhysel
 * Camille Pène @fluxcamille @labodeledition camille.pene@labodeledition.com
 * Peter Krautzberger  @pkrautz - [MathJax](http://github.com/mathjax/mathjax) peter.krautzberger@mathjax.org
- 
+* Eric Hellman @gluejar - [Unglue.it](https://unglue.it) eric@gluejar.com
