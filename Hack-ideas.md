@@ -16,7 +16,7 @@
 
 * Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online library catalogues feel like a library (Cori Allen) [Breadcrumbs & Beanstalks](https://github.com/callen6/ProtoBreadcrumbsAndBeanstalks)
 
-* package EPUB title w/ EPUB viewer into native app via PhoneGap https://github.com/pkra/epub-viewer
+* package EPUB title w/ EPUB viewer into native app via PhoneGap https://github.com/pkra/epub-viewer and https://build.phonegap.com/apps/731176
 
 ##Open for Volunteers or Inclusion in Project
 * Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
