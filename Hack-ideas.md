@@ -1,5 +1,7 @@
 ##Active Projects
 
+* multi-screen e-reader = project images on second screen (Aaron Franco, Grace Ortiz, Gabriel Ortiz, Brian Foo) - (https://github.com/beefoo/multi-screen-e-reader)
+
 * e-Textbook functionality with EPUB 3 ([Tamura-san](https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)) [Status Report](https://docs.google.com/presentation/d/1dT_3aCagui5148ykGNq2Wu48dNC8ovHuVswyumwxJAQ/edit?usp=sharing)
 
 * Deeplinks in  ( [PressBooks](https://github.com/pressbooks/pressbooks) ) ... Building books with metadata-rich markup allows us to build new kinds of functionality: automated index generation, non-linear navigation, external or extra resource layers on top of text, APIs, and more. This demo adds additional semantic markup to enable a contextual navigation layer on a text. It's a starting point for thinking about: a) user-friendly ways to add such markup, b) useful things we can do with this markup. We're starting with a webbook output, but believe we can extend these functionalities will into EPUB3. 
@@ -9,8 +11,6 @@
 * PDF (or PDF + XML) to reflowable EPUB (Dave @ NYPL, Jeremy @ Harvard, Noreen @ IA Institute)
 
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
-
-* multi-screen e-reader = project images on second screen (Aaron Franco, Grace Ortiz, Gabriel Ortiz, Brian Foo) - https://github.com/beefoo/multi-screen-e-reader
 
 * implement scrollable interface for Epub.js with continuous scroll (Brian)
 
