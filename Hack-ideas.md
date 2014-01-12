@@ -8,7 +8,7 @@
 
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
 
-* PDF (or PDF + XML) to reflowable EPUB (Dave @ NYPL, Jeremy @ Harvard, Noreen @ IA Institute)
+* PDF (or PDF + XML) to reflowable EPUB (Dave Mayo @ Harvard, Jeremy Baron, Noreen @ IA Institute)
 
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
 
