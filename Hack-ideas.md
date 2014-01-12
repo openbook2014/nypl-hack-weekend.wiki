@@ -2,7 +2,7 @@
 
 * multi-screen e-reader = project images on second screen (Aaron Franco, Grace Ortiz, Gabriel Ortiz, Brian Foo) - (https://github.com/beefoo/multi-screen-e-reader)
 
-* e-Textbook functionality with EPUB 3 ([Iwasaki, Najajima, Tamura - Sophia University])(https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)) [Status Report](https://docs.google.com/presentation/d/1dT_3aCagui5148ykGNq2Wu48dNC8ovHuVswyumwxJAQ/edit?usp=sharing)
+* e-Textbook functionality with EPUB 3 (Iwasaki, Najajima, Tamura - Sophia University)(https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)) [Status Report](https://docs.google.com/presentation/d/1dT_3aCagui5148ykGNq2Wu48dNC8ovHuVswyumwxJAQ/edit?usp=sharing)
 
 * Deeplinks in  ( [PressBooks](https://github.com/pressbooks/pressbooks) ) ... Building books with metadata-rich markup allows us to build new kinds of functionality: automated index generation, non-linear navigation, external or extra resource layers on top of text, APIs, and more. This demo adds additional semantic markup to enable a contextual navigation layer on a text. It's a starting point for thinking about: a) user-friendly ways to add such markup, b) useful things we can do with this markup. We're starting with a webbook output, but believe we can extend these functionalities will into EPUB3. (Jean Kaplansky Max Fenton, Tendi M, and Hugh McGuire)
 
