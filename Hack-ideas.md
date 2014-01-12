@@ -6,8 +6,6 @@
 
 * Deeplinks in  ( [PressBooks](https://github.com/pressbooks/pressbooks) ) ... Building books with metadata-rich markup allows us to build new kinds of functionality: automated index generation, non-linear navigation, external or extra resource layers on top of text, APIs, and more. This demo adds additional semantic markup to enable a contextual navigation layer on a text. It's a starting point for thinking about: a) user-friendly ways to add such markup, b) useful things we can do with this markup. We're starting with a webbook output, but believe we can extend these functionalities will into EPUB3. (Jean Kaplansky Max Fenton, Tendi M, and Hugh McGuire)
 
-* General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
-
 * PDF (or PDF + XML) to reflowable EPUB (Dave Mayo @ Harvard, Noreen @ IA Institute, Julia Pollacks @ Bronx Community College, Jeremy Baron)
 
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
@@ -35,3 +33,5 @@ https://github.com/EdinaVath/openbook2014-club/
 * integrate Hypothes.is Open Annotations with Readium (et. al.) (Jake Hartnell)
 * specifying/building an API for ( [PressBooks](https://github.com/pressbooks/pressbooks) ) book content ... and doing something interesting with it (Hugh McGuire)
 * open solutions for managing personal experience w/ library of EPUB content
+* General work on Epub.js (UX, new features, pushing the boundaries of what's possible) - merged w/ epub.js scrollable view
+
