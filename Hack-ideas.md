@@ -16,7 +16,7 @@
 
 * Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online library catalogues feel like a library (Cori Allen)
 
-* package EPUB title w/ EPUB viewer (ReadiumJS) into native app via PhoneGap a la Baker Framework (Peter K)
+* package EPUB title w/ EPUB viewer into native app via PhoneGap [Peter Krautzberger](https://github.com/pkra/epub-viewer)
 
 ##Open for Volunteers or Inclusion in Project
 * Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
