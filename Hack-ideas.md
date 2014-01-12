@@ -18,6 +18,8 @@
 
 * package EPUB title w/ EPUB viewer into native app via PhoneGap https://github.com/pkra/epub-viewer and https://build.phonegap.com/apps/731176
 
+* annotator plugin to support annotating against variable schemas
+
 ##Open for Volunteers or Inclusion in Project
 * Improve phone/tablet UX for ReadiumJS (e.g. more swipe/gesture support) (Bill McCoy)
 * integrate personal storage with ReadiumJS (Dropbox, Google Drive, [RemoteStorage](http://remotestorage.io/) (Bill McCoy)
