@@ -23,3 +23,4 @@
 * Aaron Franco @clickslidecto http://clickslide.co/beta
 * Gabriel Ortiz @clickslide @nothinggrinder http://clickslide.co/beta
 * Zach Coble [@coblezc](http://twitter.com/coblezc) coblezc@gmail.com
+* Amy Wolfe [@bklyndh](https://twitter.com/BklynDH)
