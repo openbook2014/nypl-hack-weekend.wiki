@@ -11,6 +11,7 @@
 * PDF (or PDF + XML) to reflowable EPUB (Dave Mayo @ Harvard, Noreen @ IA Institute, Julia Pollacks @ Bronx Community College, Jeremy Baron)
 
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
+https://github.com/EdinaVath/openbook2014-club/
 
 * implement scrollable interface for Epub.js with continuous scroll (Brian, Tom, Charlotte, Fred) [openbook2014.herokuapp.com] (//openbook2014.herokuapp.com)(https://github.com/brianyang/epub.js)
 
