@@ -20,3 +20,5 @@
 * Hugh McGuire [@hughmcguire](http://twitter.com/hughmcguire) - [PressBooks](http://pressbooks.com) hughmcguire@gmail.com
 * Rafael Vasquez @freemasonmagic tweeter itadmin@marcharch.com
 * March Chadwick march@marcharch.com
+* Aaron Franco @clickslidecto http://clickslide.co/beta
+* Gabriel Ortiz @clickslide @nothinggrinder http://clickslide.co/beta
