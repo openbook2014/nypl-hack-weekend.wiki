@@ -10,7 +10,7 @@
 
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
 
-* multi-screen e-reader = project images on second screen (Aaron Franco, Grace Ortiz, Gabriel Ortiz, Brian Foo)
+* multi-screen e-reader = project images on second screen (Aaron Franco, Grace Ortiz, Gabriel Ortiz, Brian Foo) - https://github.com/beefoo/multi-screen-e-reader
 
 * implement scrollable interface for Epub.js with continuous scroll (Brian)
 
