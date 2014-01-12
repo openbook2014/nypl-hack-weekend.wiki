@@ -22,3 +22,4 @@
 * March Chadwick march@marcharch.com
 * Aaron Franco @clickslidecto http://clickslide.co/beta
 * Gabriel Ortiz @clickslide @nothinggrinder http://clickslide.co/beta
+* Zach Coble @coblezc coblezc@gmail.com
