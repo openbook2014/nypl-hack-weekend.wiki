@@ -12,7 +12,7 @@
 
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
 
-* implement scrollable interface for Epub.js with continuous scroll (Brian)
+* implement scrollable interface for Epub.js with continuous scroll (Brian, Tom, Charlotte, Fred) [!Continuous Scroll Epub.js](//openbook2014.herokuapp.com)
 
 * Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online library catalogues feel like a library (Cori Allen) [Breadcrumbs & Beanstalks](https://github.com/callen6/ProtoBreadcrumbsAndBeanstalks)
 
