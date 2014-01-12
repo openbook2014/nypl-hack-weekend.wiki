@@ -1,6 +1,6 @@
 ##Active Projects
 
-* multi-screen e-reader = project images on second screen (Aaron Franco, Grace Ortiz, Gabriel Ortiz, Brian Foo) - (https://github.com/beefoo/multi-screen-e-reader)
+* See And Read = An interactive reading game for parents and children. (Aaron Franco, Grace Ortiz, Gabriel Ortiz, Brian Foo) - (https://github.com/beefoo/multi-screen-e-reader)
 
 * e-Textbook functionality with EPUB 3 (Iwasaki, Najajima, Tamura - Sophia University)(https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)) [Status Report](https://docs.google.com/presentation/d/1dT_3aCagui5148ykGNq2Wu48dNC8ovHuVswyumwxJAQ/edit?usp=sharing)
 
@@ -8,7 +8,7 @@
 
 * General work on Epub.js (UX, new features, pushing the boundaries of what's possible)
 
-* PDF (or PDF + XML) to reflowable EPUB (Dave Mayo @ Harvard, Noreen @ IA Institute, Julia Pollacks @ Bronx Community College, Jeremy Baron) Presentation: (https://docs.google.com/presentation/d/1RTIasMvawYtCzFv4iLoN-KgePTYTSmcxcEROogfV6a8/edit?usp=sharing)
+* PDF (or PDF + XML) to reflowable EPUB (Dave Mayo @ Harvard, Noreen @ IA Institute, Julia Pollacks @ Bronx Community College, Jeremy Baron)
 
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
 
