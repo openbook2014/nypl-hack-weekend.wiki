@@ -5,7 +5,7 @@
 * Jake Hartnell [Hypothes.is / Epub.js](http://hypothes.is) @JakeHartnell jake.hartnell@hypothes.is
 * Ric Wright [Readium Foundation](http://www.readium.org)
 * Jean Kaplansky [Aptara](http://www.aptaracorp.com) @jeankaplansky jean.kaplansky@aptaracorp.com
-* Stephen Ferranti [LearningAlly.org] (http://www.learningally.org) sferranti@learningally.org
+* Stephen Ferranti [LearningAlly.org] (http://www.learningally.org) sferranti@learningally.org @stephenferranti
 * Paul Beaudoin [NYPL Labs](http://labs.nypl.org) @nonword paulbeaudoin@nypl.org
 * Cori Allen @plainpioneer coriallen@gmail.com
 * Charlotte Chang [RoR with product design leanings] @glamouracademy charlottechang.ny@gmail.com
