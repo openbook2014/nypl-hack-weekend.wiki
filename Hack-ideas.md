@@ -2,11 +2,11 @@
 
 * See And Read = An interactive reading game for parents and children using chromecast technology to simultaneously display content and interactive veiw on a smartphone, hiDef TV, tablet or PC. (Aaron Franco, Grace Ortiz, Gabriel Ortiz, Brian Foo) - (https://github.com/beefoo/multi-screen-e-reader)
 
-* e-Textbook functionality with EPUB 3 to allow inteactive coemments and discussion to take palce around selected and highlightes materail in real-time.  (Iwasaki, Najajima, Tamura - Sophia University, Japan)(https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)) [Status Report](https://docs.google.com/presentation/d/1dT_3aCagui5148ykGNq2Wu48dNC8ovHuVswyumwxJAQ/edit?usp=sharing)
+* e-Textbook functionality with EPUB 3 to allow interactive comments and discussion to take palce around selected and highlightes materail in real-time.  (Iwasaki, Najajima, Tamura - Sophia University, Japan)(https://docs.google.com/document/d/1NWLeS-OGffBColgjDIGK0tpJ3Ez3B2OXPjsCEbRb8_c/edit?usp=sharing)) [Status Report](https://docs.google.com/presentation/d/1dT_3aCagui5148ykGNq2Wu48dNC8ovHuVswyumwxJAQ/edit?usp=sharing)
 
 * Deeplinks in  ( [PressBooks](https://github.com/pressbooks/pressbooks) ) ... Building books with metadata-rich markup allows us to build new kinds of functionality: automated index generation, non-linear navigation, external or extra resource layers on top of text, APIs, and more. This demo adds additional semantic markup to enable a contextual navigation layer on a text. It's a starting point for thinking about: a) user-friendly ways to add such markup, b) useful things we can do with this markup. We're starting with a webbook output, but believe we can extend these functionalities will into EPUB3. (Jean Kaplansky Max Fenton, Tendi M, and Hugh McGuire)
 
-* PDF (or PDF + XML) to reflowable EPUB (Dave Mayo @ Harvard, Noreen @ IA Institute, Julia Pollacks @ Bronx Community College, Jeremy Baron)
+* PDF (or PDF + XML) to reflowable EPUB (Dave Mayo @ Harvard, Noreen @ IA Institute, Julia Pollacks @ Bronx Community College, Jeremy Baron) [Github](https://github.com/pobocks/pdf2freedom)
 
 * Online Book Club, user can create new clubs / join clubs, members have the currently picked e-book available to them, can highlight and discuss quotes/passages, forum/social media features, etc. (Edina Vath) 
 https://github.com/EdinaVath/openbook2014-club/ (coming soon)
