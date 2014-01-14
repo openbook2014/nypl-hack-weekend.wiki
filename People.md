@@ -26,3 +26,4 @@
 * Zach Coble [@coblezc](http://twitter.com/coblezc) coblezc@gmail.com
 * Amy Wolfe [@bklyndh](https://twitter.com/BklynDH)
 * Fred Chasen [fchasen.com](http://fchasen.com) / [epub.js](https://github.com/futurepress/epub.js/)
+* AJ Renold [@AJRenold](http://twitter.com/ajrenold)
