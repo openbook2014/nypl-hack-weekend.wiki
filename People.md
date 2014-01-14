@@ -16,6 +16,7 @@
 * Noreen Whysel - [Information Architecture Institute](http://iainstitute.org), MSLIS Pratt, @nwhysel
 * Camille Pène @fluxcamille @labodeledition camille.pene@gmail.com
 * Ben Vershbow @subsublibrary benjaminvershbow@nypl.org
+* David Riordan - [NYPL Labs](http://labs.nypl.org) | t:[@riordan](https://twitter.com/riordan) | [davidriordan@nypl.org](mailto:davidriordan@nypl.org)
 * Peter Krautzberger  @pkrautz - [MathJax](http://github.com/mathjax/mathjax) peter.krautzberger@mathjax.org
 * Eric Hellman @gluejar - [Unglue.it](https://unglue.it) eric@gluejar.com
 * Hugh McGuire [@hughmcguire](http://twitter.com/hughmcguire) - [PressBooks](http://pressbooks.com) hughmcguire@gmail.com
