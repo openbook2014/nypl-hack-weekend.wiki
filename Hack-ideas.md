@@ -13,7 +13,8 @@ https://github.com/EdinaVath/openbook2014-club/ (coming soon)
 
 * Implement scrollable interface for Epub.js with continuous scroll (Brian, Tom, Charlotte, Fred) [openbook2014.herokuapp.com] (//openbook2014.herokuapp.com)(https://github.com/brianyang/epub.js)
 
-* Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) to make the user experience of online library catalogues feel like a library (Cori Allen, Emma Spencer, Elizabeth, Zach Cobel, Shawn Farrell and Amy Wolfe) [Breadcrumbs & Beanstalks](http://callen6.github.io/ProtoBreadcrumbsAndBeanstalks/) [Github](https://github.com/callen6/ProtoBreadcrumbsAndBeanstalks)
+* Work with DPLA StackLife (https://stacklife-dpla.law.harvard.edu/#) and expand 
+to make prototype of multi-axis library catalog discovery layer allowing users to quickly browse collections and narrow/expand their search based on user-defined search terms (e.g. title, author, subject, etc.) (Cori Allen, Emma Spencer, Elizabeth, Zach Coble, Shawn Farrell and Amy Wolfe) [Breadcrumbs & Beanstalks](http://callen6.github.io/ProtoBreadcrumbsAndBeanstalks/) [Github](https://github.com/callen6/ProtoBreadcrumbsAndBeanstalks)
 
 * package EPUB title w/ EPUB viewer into native app via PhoneGap https://github.com/pkra/epub-viewer and https://build.phonegap.com/apps/731176 (Peter K).
 
