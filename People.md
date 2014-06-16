@@ -29,4 +29,4 @@
 * Fred Chasen [fchasen.com](http://fchasen.com) / [epub.js](https://github.com/futurepress/epub.js/)
 * AJ Renold [@AJRenold](http://twitter.com/ajrenold)
 * Magnus Rudolfsen [@rudolfsen](http://twitter.com/rudolfsen) / magnus@bokbasen.no
-* Ray Schwartz [@schwartzray] / schwartz@panix.com
+* Ray Schwartz [@schwartzray] (http://twitter.com/schwartzray) / schwartz@panix.com
