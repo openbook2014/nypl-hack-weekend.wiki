@@ -25,7 +25,6 @@
 * Aaron Franco @clickslidecto http://clickslide.co/beta
 * Gabriel Ortiz @clickslide @nothinggrinder http://clickslide.co/beta
 * Zach Coble [@coblezc](http://twitter.com/coblezc) coblezc@gmail.com
-* Amy Wolfe [@bklyndh](https://twitter.com/BklynDH)
 * Fred Chasen [fchasen.com](http://fchasen.com) / [epub.js](https://github.com/futurepress/epub.js/)
 * AJ Renold [@AJRenold](http://twitter.com/ajrenold)
 * Magnus Rudolfsen [@rudolfsen](http://twitter.com/rudolfsen) / magnus@bokbasen.no
